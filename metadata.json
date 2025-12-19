@@ -1,0 +1,7 @@
+{
+  "name": "Interior Plus CRM",
+  "description": "A professional Lead Management and CRM system for interior design companies, featuring role-based access, comprehensive reporting, and AI-powered insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
